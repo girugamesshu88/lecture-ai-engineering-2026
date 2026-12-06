@@ -84,6 +84,7 @@
 
 ## 片付け
 
-- 状況：未実施。提出準備後に削除し、この欄を更新する。
-- terraform destroyの最後の行：未実施
-- state用バケットの削除：未実施
+- 片付けの状況：済
+- terraform destroyの最後の行：Destroy complete! Resources: 36 destroyed.
+- state用バケットの削除：バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。
+- stateに管理中のリソースがないことを確認し、過去のバージョン19件と削除マーカー10件も削除した。
